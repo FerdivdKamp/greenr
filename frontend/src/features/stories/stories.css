@@ -1,0 +1,50 @@
+.stories-page {
+  max-width: 42rem;
+  margin: clamp(1rem, 5vw, 4rem) auto;
+}
+
+.stories-page h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.12;
+}
+
+.story-article h1 {
+  margin-top: 0.5rem;
+}
+
+.story-article p {
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+.stories-page time {
+  color: #b9cfb6;
+  font-size: 0.9rem;
+}
+
+.story-footer {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #6f8e71;
+}
+
+.story-footer h2 {
+  margin: 0;
+}
+
+.story-list {
+  padding: 0;
+  list-style: none;
+}
+
+.story-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin: 0;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #6f8e71;
+}

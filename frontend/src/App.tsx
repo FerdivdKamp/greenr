@@ -20,6 +20,7 @@ export default function App() {
   }
   return <div className="app-shell"><header><nav aria-label="Main navigation">
     <Link to="/">greenr</Link>
+    <Link to="/stories">Stories</Link>
     {session ? <><Link to="/items">Items</Link><Link to="/questionnaires">Questionnaires</Link><Link to="/account">Account</Link><button onClick={signOut}>Sign out</button></> : <><Link to="/login">Sign in</Link><Link to="/register">Create account</Link></>}
   </nav></header><main>{message && <p role="status">{message}</p>}<Suspense fallback={<p role="status">Loading page?</p>}><Outlet /></Suspense></main></div>;
 }
